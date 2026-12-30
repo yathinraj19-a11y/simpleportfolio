@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>*{box-sizing:border-box}body{margin:0}</style>
+<title>Yathin Raj M</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Resume website of Yathin Raj M, a BTech CSE student. A single-page portfolio with education, skills, certifications, an award and contact links.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* single column resume: name, about, then ruled sections with a label column */
+:root{--bg:#f5f7f9;--fg:#14202e;--muted:#526172;--line:#d3dae2;--accent:#0b6b73;--panel:#ffffff;--gold:#8a6410}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f151d;--fg:#e7edf4;--muted:#9fadbd;--line:#2a3646;--accent:#5cc8cf;--panel:#17202b;--gold:#e0b552;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f151d;--fg:#e7edf4;--muted:#9fadbd;--line:#2a3646;--accent:#5cc8cf;--panel:#17202b;--gold:#e0b552;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:860px;margin:0 auto;padding-block:40px 56px}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,10vw,4.5rem);letter-spacing:-.02em}
+h2{font-size:1.1rem;color:var(--accent)}
+h3{font-size:1.1rem}
+p{margin:0}
+a{color:var(--accent)}
+.role{font-size:1.15rem;margin-top:8px}
+.about{max-width:60ch;color:var(--muted);margin-top:16px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+.btn{border:1.5px solid var(--accent);border-radius:6px;padding:8px 16px;text-decoration:none;font:600 .95rem Inter,system-ui,sans-serif;background:none;color:var(--accent);cursor:pointer}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.email{overflow-wrap:anywhere;user-select:all}
+section{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding-block:32px;margin-top:8px}
+section:first-of-type{margin-top:40px}
+.muted{color:var(--muted)}
+ul{list-style:none;margin:0;padding:0}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills li{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:6px 12px}
+.certs li{padding-block:20px;border-bottom:1px solid var(--line)}
+.certs li:first-child{padding-top:0}
+.row{display:flex;justify-content:space-between;gap:16px}
+.certs img{display:block;width:100%;height:auto;margin-top:12px;border:1px solid var(--line);border-radius:6px}
+.certs small{display:block;color:var(--muted);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.grade{color:var(--gold);font-weight:600;white-space:nowrap;text-align:right}
+figure{margin:16px 0 0}
+figure img{display:block;width:100%;height:auto;border-radius:8px}
+@media (max-width:600px){section{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Yathin Raj M</h1>
+<p class="role">B.Tech Computer Science and Engineering student</p>
+<p class="muted">Date of birth: 19 December 2006</p>
+<p class="about">I'm studying at S-VYASA (Deemed to be University), class of 2029, with a foundation in programming, data structures, databases, web development and generative AI. I'm looking for internship opportunities in software development, web development or AI.</p>
+<div class="links">
+<a class="btn" href="https://www.linkedin.com/in/yathin-raj-m-98a7a2455" target="_blank" rel="noopener">LinkedIn</a>
+<button class="btn" id="copy" type="button">Copy email</button>
+<span class="email" id="email">yathinraj19@gmail.com</span>
+</div>
+</header>
+<section><h2>Education</h2><div><h3>B.Tech, Computer Science and Engineering</h3><p>S-VYASA Deemed to be University</p><p class="muted">2025 – 2029 (expected)</p><p><strong>CGPA 8.80</strong> after two semesters</p><p class="muted">Semester 1 SGPA 8.64 · Semester 2 SGPA 8.96</p></div></section>
+<section><h2>Skills</h2><ul class="skills"><li>Python</li><li>C++</li><li>Data structures</li><li>Front-end development</li><li>Web technologies</li><li>Database systems</li><li>Generative AI</li><li>LLM applications</li><li>Full stack web development</li></ul></section>
+<section><h2>Certifications</h2><div>
+<p class="muted" style="margin-bottom:16px">FutureSkills Prime (MeitY and nasscom), 21 December 2026</p>
+<ul class="certs">
+<li><div class="row"><div>Gen AI Certification Program<small>FSP/2026/12/10624993</small></div><span class="grade">Gold · 100%</span></div><img src="cert-genai.jpg" width="1400" height="989" alt="First page of the Gen AI Certification Program certificate"></li>
+<li><div class="row"><div>Python Programming for Artificial Intelligence<small>FSP/2026/12/10625969</small></div><span class="grade">Gold</span></div><img src="cert-pyai.jpg" width="1400" height="989" alt="First page of the Python Programming for Artificial Intelligence certificate"></li>
+<li><div class="row"><div>Course on Python<small>FSP/2026/12/10626151</small></div><span class="grade">Gold</span></div><img src="cert-python.jpg" width="1400" height="989" alt="First page of the Course on Python certificate"></li>
+<li><div class="row"><div>Full Stack Web Development Hybrid Training Program<small>FSP/2026/12/10626059</small></div><span class="grade">Gold</span></div><img src="cert-fullstack.jpg" width="1400" height="989" alt="First page of the Full Stack Web Development Hybrid Training Program certificate"></li>
+</ul></div></section>
+<section><h2>Award</h2><div><h3>Leadership Excellence Award</h3><p class="muted">Certificate of Achievement, 10 August 2026</p>
+<p>Awarded for organising workshops and events at college.</p>
+<figure><img src="award.jpg" width="1200" height="800" alt="Yathin Raj M receiving the Leadership Excellence Award certificate on stage"></figure></div></section>
+<section><h2>Languages</h2><ul class="skills"><li>English</li><li>Kannada</li><li>Hindi</li></ul></section>
+</main>
+<script>
+const b=document.getElementById('copy'),e=document.getElementById('email');
+b.addEventListener('click',()=>{const sel=()=>{const r=document.createRange();r.selectNodeContents(e);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Email selected'};
+navigator.clipboard?navigator.clipboard.writeText(e.textContent).then(()=>b.textContent='Email copied',sel):sel()});
+</script>
+
+</body>
+</html>
